@@ -8,7 +8,7 @@ Run a persistent Valley room for Dirt Town players. The coordinator keeps the la
 2. Choose **Connect** to join a room or **Dedicated Host** to run the coordinator. The setup locates Dirt Town through Steam and installs the game mod for Connect.
 3. For **Connect**, paste the invite link and click **Join**. For **Dedicated Host**, select the Valley save and choose your public IPv4 or Radmin VPN. Send the invite privately to the players.
 
-Dirt Town Connect uses DirtTownModLoader. To receive signed updates on startup, select **Allow automatic updates** in Connect or Dedicated Host. The choice is saved for each app and can be turned off at any time. Updates are installed when Dirt Town is closed.
+Connect Setup installs the official DirtTownModLoader 2.4.0 when needed. Automatic Valley hosting supports Steam builds 27290801 and 27184849. To receive signed updates on startup, select **Allow automatic updates** in Connect or Dedicated Host. The choice is saved for each app and can be turned off at any time. Updates are installed when Dirt Town is closed.
 
 ## Linux x64
 
