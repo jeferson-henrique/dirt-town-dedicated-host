@@ -4,15 +4,15 @@ Run a persistent Valley room for Dirt Town players. The coordinator keeps the la
 
 ## Windows
 
-1. Close Dirt Town and download the **Direct Setup** from [Releases](https://github.com/jeferson-henrique/dirt-town-dedicated-host/releases/latest).
+1. Close Dirt Town and download the [Windows Direct Setup 0.6.10](https://github.com/jeferson-henrique/dirt-town-dedicated-host/releases/download/v0.6.10/DirtTown-Direct-Setup-0.6.10.exe).
 2. Choose **Connect** to join a room or **Dedicated Host** to run the coordinator. The setup locates Dirt Town through Steam and installs the game mod for Connect.
 3. For **Connect**, paste the invite link and click **Join**. For **Dedicated Host**, select the Valley save and choose your public IPv4 or Radmin VPN. Send the invite privately to the players.
 
-Connect Setup installs the official DirtTownModLoader 2.4.0 when needed. Automatic Valley hosting supports Steam builds 27290801 and 27184849. To receive signed updates on startup, select **Allow automatic updates** in Connect or Dedicated Host. The choice is saved for each app and can be turned off at any time. Updates are installed when Dirt Town is closed.
+Connect Setup installs the official Dirt Town Mod Loader 4.0.1 and upgrades recognized older versions. Automatic Valley hosting supports Steam builds 27366926, 27290801, and 27184849. To receive signed updates on startup, select **Allow automatic updates** in Connect or Dedicated Host. The choice is saved for each app and can be turned off at any time. Updates are installed when Dirt Town is closed.
 
 ## Linux x64
 
-Download the Linux binary from Releases on an x86_64 Linux machine with glibc and OpenSSL. This coordinator uses public IPv4. Allow inbound TCP port 47852. On a home network, forward it to the Linux machine.
+Download the [Linux host 0.6.9](https://github.com/jeferson-henrique/dirt-town-dedicated-host/releases/download/v0.6.9/dirttown-dedicated-host-0.6.9-linux-x64) on an x86_64 Linux machine with glibc and OpenSSL. This coordinator uses public IPv4. Allow inbound TCP port 47852. On a home network, forward it to the Linux machine.
 
 Save the download in `~/dirttown-host` as `dirttown-dedicated-host`, save a copy of your map as `~/dirttown-host/valley.save`, and run the commands below.
 
